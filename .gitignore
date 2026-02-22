@@ -1,0 +1,12 @@
+# Ignore build output
+dpi_engine.exe
+dpi_engine
+
+# Ignore packet capture files
+*.pcap
+
+# Optional: ignore output files
+output.pcap
+
+# Ignore VS Code settings (optional)
+.vscode/
